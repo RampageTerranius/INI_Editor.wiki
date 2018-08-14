@@ -2,8 +2,8 @@ Upto Date as of Version 1.0.6
 
 wiki is currently a work in progress, some data may be missing.
 
-Classes:
-1. INI
-2. Tree
-3. Data
+Classes:  
+[1. INI](https://github.com/RampageTerranius/INI_Editor/wiki/INI)  
+[2. Tree](https://github.com/RampageTerranius/INI_Editor/wiki/Tree)  
+[3. Data](https://github.com/RampageTerranius/INI_Editor/wiki/Data)  
 
