@@ -137,7 +137,7 @@ Resets all variables and prepares the object for use.
 **private bool ConsoleDetected()**  
 Determines if a Console is open or not.
 
-**private void LogError(string error)** 
+**private void LogError(string error)**  
 Puts the given string into lastError then attempts to print the error onto a Console if it exists.  
 Used to log what the last error was.
  
