@@ -1,4 +1,4 @@
-Upto Date as of Version 1.0.6
+Upto Date as of Version 1.0.6.3 (14/08/2018)
 
 wiki is currently a work in progress, some data may be missing.
 
