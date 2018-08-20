@@ -23,5 +23,9 @@ Override of default ToString()
 returns the name of the tree, does not return any data to do with the tree.  
 if returning data from the tree is required either use INI.GetValue() or TreeToString()
 
-**`public string TreeToString`**  
+**`public string TreeToString()`**  
 returns the entire trees data in the same format as would be infile.
+
+**`public string[,] TreeToStringArray()`**  
+returns a multidimensional string array storing all the data in the tree  
+format is [data name, data value]
