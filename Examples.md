@@ -4,16 +4,14 @@ Page not yet completed.
 
 Open a .ini file, read a value then add a value based on the read value:
 
-`{`
- `INI i = new INI("mydata.ini");`
+	
+	INI i = new INI("mydata.ini");
 
- `bool fullscreen = false;`
+	bool fullscreen = false;
  
- `if (i.TreeExists("Settings"))`
- `{`
-  `if (i.ValueExists("Settings", "FullScreen"))`
-   `fullscreen = i.GetValueAsBool("Settings", "FullScreen");`
- `}`
+	if (i.TreeExists("Settings"))	
+		if (i.ValueExists("Settings", "FullScreen"))
+			fullscreen = i.GetValueAsBool("Settings", "FullScreen");	
 
-`Console.WriteLine(fullscreen);`
-`}`
+	Console.WriteLine(fullscreen);
+	
