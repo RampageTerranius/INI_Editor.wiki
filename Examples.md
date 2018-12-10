@@ -2,7 +2,7 @@ Page not yet completed.
 
 
 
-Open a .ini file, read a value then add a value based on the read value:
+Open a .ini file, read a value then print it to console
 
 	
 	INI i = new INI("mydata.ini");
