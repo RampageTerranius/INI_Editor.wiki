@@ -3,6 +3,7 @@ Page not yet completed.
 
 
 Open a .ini file, read a value then add a value based on the read value:
+
 `{`
  `INI i = new INI("mydata.ini");`
 
